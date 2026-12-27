@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon",
+  "description": "Realistic 3D open-world city and mountain racing game with PBR materials, soft shadows, HDRI lighting, planar reflections, volumetric fog, particles, and cinematic color grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
